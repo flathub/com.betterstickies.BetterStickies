@@ -30,8 +30,8 @@
         {
           "type": "archive",
           "only-arches": ["x86_64"],
-          "url": "https://github.com/HimaSphere/BetterStickies/releases/download/v1.6.5/BetterStickies_1.6.5-x86_64.tar.gz",
-          "sha256": "7ab6f294cbf6501b08c419b6f2dd8cedeede442c3c123f761b5160196db2ca89",
+          "url": "https://github.com/HimaSphere/BetterStickies/releases/download/v1.7.0/BetterStickies_1.7.0-x86_64.tar.gz",
+          "sha256": "20a984dd276cf777c1d93d6d4e251cec5a815ff462cba2e93e9be6752a54bdd0",
           "dest": "betterstickies",
           "strip-components": 0,
           "x-checker-data": {
@@ -44,8 +44,8 @@
         {
           "type": "archive",
           "only-arches": ["aarch64"],
-          "url": "https://github.com/HimaSphere/BetterStickies/releases/download/v1.6.5/BetterStickies_1.6.5-aarch64.tar.gz",
-          "sha256": "6036033beb028a3acf1f306bc831ef4e8875d455668075cce6fbb0f66375ed5e",
+          "url": "https://github.com/HimaSphere/BetterStickies/releases/download/v1.7.0/BetterStickies_1.7.0-aarch64.tar.gz",
+          "sha256": "c4bcabc70c791b21cc292b7ec6ab12563152857f17511d79b01ab11b26714abe",
           "dest": "betterstickies",
           "strip-components": 0,
           "x-checker-data": {
